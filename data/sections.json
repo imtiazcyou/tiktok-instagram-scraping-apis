@@ -1,0 +1,20 @@
+{
+ "sections": [
+  {"id":"tiktok_videos","emoji":"🎬","title":"TikTok videos & search","blurb":"Pull videos with views, likes, shares, saves and sounds from hashtags, keywords, profiles or direct URLs."},
+  {"id":"ig_reels","emoji":"📸","title":"Instagram reels & posts","blurb":"Reels, posts and carousels with plays, likes, comments, captions and audio, by profile, keyword or URL."},
+  {"id":"hashtags","emoji":"#️⃣","title":"Hashtags","blurb":"Size a hashtag, pull its top and newest posts, and compare tags before you commit to a niche."},
+  {"id":"profiles","emoji":"👤","title":"Profiles & creators","blurb":"Bios, follower counts, posting history and creator search: the raw material for vetting and benchmarking."},
+  {"id":"comments","emoji":"💬","title":"Comments","blurb":"What the audience actually says: questions, objections, requests. Gold for hooks and FAQs."},
+  {"id":"trends","emoji":"📈","title":"Trends, sounds & ads","blurb":"Trending hashtags, sounds and top-performing ads (TikTok Creative Center, Meta Ad Library)."},
+  {"id":"followers","emoji":"👥","title":"Followers & audience","blurb":"Follower counts over time, follower/following lists, mentions and lookalike accounts."},
+  {"id":"transcripts","emoji":"📝","title":"Transcripts (AI-ready)","blurb":"Turn short videos into text so you can search, summarize and feed them to an LLM."},
+  {"id":"stories","emoji":"⭕","title":"Instagram stories & highlights","blurb":"Active stories and saved highlights from public profiles."},
+  {"id":"shop","emoji":"🛍️","title":"TikTok Shop & commerce","blurb":"Best-selling products, reviews and the videos that drive sales."}
+ ],
+ "picks": {
+  "trend":{"emoji":"🔥","title":"Trend research","why":"Spot rising hashtags, sounds and formats early","ids":["data_xplorer/tiktok-trends","clockworks/tiktok-hashtag-scraper","clockworks/tiktok-sound-scraper","memo23/instagram-reels-search-scraper","agentx/instagram-trending-scraper","apify/instagram-hashtag-scraper"]},
+  "competitor":{"emoji":"🕵️","title":"Competitor analysis","why":"See what rivals post, how it performs and which ads they run","ids":["clockworks/tiktok-profile-scraper","apify/instagram-reel-scraper","apify/instagram-post-scraper","lexis-solutions/tiktok-ads-scraper","jmlp/meta-ad-library-scraper","clockworks/tiktok-comments-scraper"]},
+  "vetting":{"emoji":"✅","title":"Creator vetting","why":"Check real reach, engagement and audience before you pay","ids":["apify/instagram-profile-scraper","apify/instagram-followers-count-scraper","clockworks/tiktok-profile-scraper","apify/instagram-comment-scraper","apify/instagram-tagged-scraper","funny_ground/tiktok-influencer-finder"]},
+  "ai":{"emoji":"🤖","title":"AI content workflow","why":"Get clean text + metrics an LLM can reason over","ids":["clockworks/tiktok-transcript-extractor","afanasenko/instagram-reel-script-extractor","clockworks/tiktok-scraper","apify/instagram-scraper","steadyfetch/instagram-reel-transcript-scraper"]}
+ }
+}
